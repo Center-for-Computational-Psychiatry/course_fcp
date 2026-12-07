@@ -1,10 +1,10 @@
-# Foundations of computational psychiatry - Spring 2025
+# Foundations of computational psychiatry - Spring 2027
 
 **Instructors**: [Vincenzo Fiore](https://profiles.mountsinai.org/vincenzo-guido-fiore), [Angela Radulescu](https://www.angelaradulescu.com/) 
 
 **Teaching Assistant**: [Ülgen Kilic](https://ulgenklc.github.io/)
 
-**Time**: Mondays 1-4pm
+**Time**: Wednesdays 10am-1pm
 
 **Location**: Sinai Center for Computational Psychiatry, 55 W 125th St, Floor 13
 
@@ -32,18 +32,22 @@ Recommended background:
 
 + [Dayan, P., & Abbott, L. (2001). Theoretical neuroscience.](https://boulderschool.yale.edu/sites/default/files/files/DayanAbbott.pdf) 
 
+**Course structure:** The course covers two theory-driven modeling frameworks, reinforcement learning (*RL*) and Bayesian inference (*Bayes*), as well as neural dynamics and *data-driven* approaches such as hidden Markov models. Model fitting lectures are spread throughout the course, so that students get hands-on experience fitting each type of model as they learn about it. Each lecture is tagged with its framework and whether it focuses on *simulation* or *fitting*.
+
 **Schedule:**
 
-* **Feb. 10th**: Intro to computational psychiatry 
++ **Feb. 17th**: Intro to computational psychiatry (Angela Radulescu)
     - [Intro paper](https://pubmed.ncbi.nlm.nih.gov/31017638/)
     - [S&B Ch. 1](https://www.dropbox.com/s/c5bj6odbm0g3i0g/RLbook2020-Chapter%201.pdf?dl=0)
     - [S&B Ch. 2](https://www.dropbox.com/s/w1v1gey5r796qwh/RLbook2020-Chapter%202.pdf?dl=0)
     - [Slides](https://www.dropbox.com/scl/fi/14zbz5gtfz2njv5pxisbw/Lecture-1.pdf?rlkey=xoagfsst3t4j3insz2w8xxavk&dl=0)
     - [Recording](https://www.dropbox.com/scl/fi/sdqpval8kwoj4w9m4w8wj/Lecture-1.mp4?rlkey=1qal1e8r7j7qpu16hyiyun69y&dl=0)
     - [Code](https://colab.research.google.com/drive/16Mv1O9MBzsEElsJiPHD8wbxarwbtZf2a?usp=sharing)
-    - [Solutions](https://colab.research.google.com/drive/13yQBFisQAYE3tD9BZFEnvgj_Mg_jNoWH?usp=drive_link)
+    - [Solutions](https://colab.research.google.com/drive/13yQBFisQAYE3tD9BZFEnvgj_Mg_jNoWH?usp=drive_link) 
 
-* **Feb. 24th**: Anxiety, avoidance and uncertainty 
++ **Feb. 24th**: Model fitting I (Vincenzo Fiore) · *Fitting*
+
++ **Mar. 3rd**: Anxiety, avoidance and sequential evaluation (Angela Radulescu) · *RL · Simulation*
     - [Intro paper](https://lilianweng.github.io/posts/2018-02-19-rl-overview/)
     - [S&B Ch. 3](https://www.dropbox.com/s/l00l0ctmcuhj42y/RLbook2020-Chapter%203.pdf?dl=0)
     - [S&B Ch. 4](https://www.dropbox.com/s/bdp3wp63q7myucv/RLbook2020-Chapter%204.pdf?dl=0)
@@ -51,40 +55,36 @@ Recommended background:
     - [Slides](https://www.dropbox.com/scl/fi/t1z8gc4d1f7ov0k24vxmi/Lecture-2.pdf?rlkey=jh0gca2m43w73t3ndwbbuqpg9&dl=0)
     <!-- - [Recording](hello) -->
     - [Code](https://colab.research.google.com/drive/1u6XzVbdeFgR1ev6mXHvEn68czfvTea7M#scrollTo=yIHsc5_kd1yL)
-    - [Solutions](https://colab.research.google.com/drive/12caet74yDhRGY8iZjpbZg2VyrnQTqF0R)
+    - [Solutions](https://colab.research.google.com/drive/12caet74yDhRGY8iZjpbZg2VyrnQTqF0R) 
 
-+ **Mar. 3rd**: Mood instability and learning 
++ **Mar. 10th**: Mood instability and learning (Angela Radulescu) · *RL · Simulation*
     - [Intro paper](https://www.princeton.edu/~yael/Publications/Niv2009.pdf)
     - [S&B Ch. 6](https://www.dropbox.com/s/p2njyivzwzaljis/RLbook2020-Chapter%206.pdf?dl=0)
     - [**JC: Rutledge et al.**](https://pubmed.ncbi.nlm.nih.gov/25092308/)
     - [Slides](https://www.dropbox.com/scl/fi/kkacfue8rw9442xcetbx4/Lecture-3.pdf?rlkey=cca9aturyeijphk2z584fh1jq&dl=0)
     <!-- - [Recording](hello) -->
     - [Code](https://colab.research.google.com/drive/1hP4p-zNHg7ms1OWKk21rSyqnBVtKWLuZ#scrollTo=RFDVLwReQrWT)
-    - [Solutions](hello)
+    - [Solutions](hello) 
 
-+ **Mar. 10th**: Depression, effort and planning 
++ **Mar. 17th**: Depression, effort and planning (Angela Radulescu) · *RL · Simulation*
     - [Intro paper](https://pubmed.ncbi.nlm.nih.gov/25705929/)
     - [S&B Ch. 8](https://www.dropbox.com/scl/fi/20p0zrk5z9jo5b272dz00/RLbook2020-Chapter-8.pdf?rlkey=87qmi9sezfxtt0s4z1zrdz2z9&dl=0)
     - [**JC: Huys et al.**](https://pmc.ncbi.nlm.nih.gov/articles/PMC3297555/pdf/pcbi.1002410.pdf)
     - [Slides](https://www.dropbox.com/scl/fi/sm76uo4vwh7gqh8pfti2r/Lecture-4.pdf?rlkey=vm3uheq8bnxc757qcu8lw5422&dl=0)
     <!-- - [Recording](hello) -->
     - [Code](https://colab.research.google.com/drive/19sUF20ukbDd16Dl35wxsibZnCz-0fjNC#scrollTo=ffRJS2ROra4O)
-    - [Solutions](https://colab.research.google.com/drive/1aIjGY9H9ni3OpKYwK1Dh_Fi-Lew2VWbA)
+    - [Solutions](https://colab.research.google.com/drive/1aIjGY9H9ni3OpKYwK1Dh_Fi-Lew2VWbA) 
 
-+ **Mar. 17th**: Naturalistic computational psychiatry 
++ **Mar. 24th**: Attention, goals and other agents (Angela Radulescu) · *RL · Simulation*
     - [Intro paper](https://www.sciencedirect.com/science/article/pii/S1364661323002127)
     - [S&B Ch. 9](https://www.dropbox.com/scl/fi/svqaxubvhy9g1jnetsfkv/RLbook2020-Chapter-9.pdf?rlkey=lwu8x0phypngsh6gvoeyhnstl&dl=0)
     - [**JC: Berwian et al.**](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2761562)
     - [Slides](https://www.dropbox.com/scl/fi/l1w4oxrzea86mg936wwnk/Lecture-5.pdf?rlkey=l5z94rc8bxhnq66i48x839jhq&dl=0)
     - [Recording](https://www.dropbox.com/scl/fi/ba27ld6msa901qi8sm4ij/Lecture-5.mp4?rlkey=fc6lq3xlfrgx1bqigtegv0c62&dl=0)
     - [Code](hello)
-    - [Solutions](https://colab.research.google.com/drive/1EXpsA7hIZuJYhKaFbQJh0T3PcYPbRPKj)
+    - [Solutions](https://colab.research.google.com/drive/1EXpsA7hIZuJYhKaFbQJh0T3PcYPbRPKj) 
 
-+ **Mar. 24th**: Spring Break 
-
-+ **Mar. 31st**: Break 
-
-+ **Apr. 7th**: Belief updating with discrete evidence 
++ **Mar. 31st**: Belief updating with discrete evidence (Vincenzo Fiore) · *Bayes · Simulation*
     - [Intro paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC8823284/)
     - [M&K&G Ch. 1](https://www.cns.nyu.edu/malab/static/files/Bayesian_models_of_perception_and_action_v3.pdf)
     - [M&K&G Ch. 2](https://www.cns.nyu.edu/malab/static/files/Bayesian_models_of_perception_and_action_v3.pdf)
@@ -92,22 +92,16 @@ Recommended background:
     - [Recording](https://www.dropbox.com/scl/fi/v10z3kheakf34120y7omx/Lecture6_recording.mp4?rlkey=012bnz5mgd7xikxzj84e0xtmd&dl=0)
     - [MATLAB code](https://www.dropbox.com/scl/fi/44ghsvr30bpw62oo5g45v/Lecture6_code_matlab.zip?rlkey=ghs0m3ozzmqtkz9urwwhoo2hk&dl=0)
     - [Python code](https://www.dropbox.com/scl/fi/1j03c7w9akcxz4chs7jsl/Lecture6_code_python.zip?rlkey=cf6m9aezppb2sxsn72ykr154q&dl=0)
-    - [Solutions](hello)
+    - [Solutions](hello) 
 
-+ **Apr. 14th**: Break 
++ **Apr. 7th**: Neurocomputational phenotypes (Vincenzo Fiore) · *Bayes · Fitting*
+    - [Intro paper](https://www.princeton.edu/~ndaw/d10.pdf)
+    - [M&K&G Section C](https://boulderschool.yale.edu/sites/default/files/files/DayanAbbott.pdf)
+    - [**JC: Wilson & Collins**](https://elifesciences.org/articles/49547)
+    - [Slides](https://www.dropbox.com/scl/fi/u475b0xkiu46jhofe96a6/Lecture9_2025.pdf?rlkey=d8flgm3colygx9q2o3l59qfbz&st=mfd8dgur&dl=0)
+    - [Recording](https://www.dropbox.com/scl/fi/x1lnzy9tjhss97injnid4/Lecture9.mp4?rlkey=6hz19haeba8709mp4wbufpic9&st=zfmy20t2&dl=0) 
 
-+ **Apr. 21st**: Hierarchical thinking 
-    - [Intro paper](https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2014.00131/full)
-    - [M&K&G Ch. 5](https://www.cns.nyu.edu/malab/static/files/Bayesian_models_of_perception_and_action_v3.pdf)
-    - [M&K&G Ch. 12](https://www.cns.nyu.edu/malab/static/files/Bayesian_models_of_perception_and_action_v3.pdf)
-    - [**JC: Cassidy et al.**](https://www.cell.com/action/showPdf?pii=S0960-9822%2818%2930004-6)
-    - [Slides](https://www.dropbox.com/scl/fi/osouuhj9z8of8qb3wox10/Lecture7_2025.pdf?rlkey=ilse945gpwlv7n1hg1j6s2omy&dl=0)
-    - [Recording](https://www.dropbox.com/scl/fi/qiy86a3ssapbnoae4hpr6/Lecture-7.m4a?rlkey=b35m0kfofqndfho8dippjdzio&dl=0)
-    - [MATLAB code](https://www.dropbox.com/scl/fi/uj81xx353ia2i5xodvmqy/week_7_MATLAB.zip?rlkey=0i3dhme0515egyfjx95a55v6k&dl=0)
-    - [Python code](https://www.dropbox.com/scl/fi/uupttsyi5y2wu7z3awunb/2stage_AI_EVestimations.ipynb?rlkey=9y9qdvad1fucgb3j9z550r574&dl=0)
-    - [Solutions](hello)
-
-+ **Apr. 28th**: Non-linear dynamics in the brain 
++ **Apr. 14th**: Non-linear dynamics in the brain (Vincenzo Fiore) · *Neural dynamics · Simulation*
     - [Intro paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC2691385/)
     - [D & A Ch. 7](https://boulderschool.yale.edu/sites/default/files/files/DayanAbbott.pdf)
     - [**JC: Suryanarayana et al.**](https://www.sciencedirect.com/science/article/pii/S0893608018302880)
@@ -115,16 +109,15 @@ Recommended background:
     - [Recording](https://www.dropbox.com/scl/fi/gwvhdqi6zt4dewlz9n3t0/Lecture-8.mp4?rlkey=spkmi05wey02nstiwcjpmfqpr&st=zkm7k130&dl=0)
     - [MATLAB code](https://www.dropbox.com/scl/fi/lai2v3wh580bm5hkh2791/Onset_detector.m?rlkey=k6wepqffm8s8n04xy44z8xlma&st=087s7mab&dl=0)
     - [Python code](https://www.dropbox.com/scl/fi/kdvt9qycp64ivb0gcs1n0/Onset_detector.ipynb?rlkey=2q1dbca7hs7ulznc0134yqdh8&st=ftybolth&dl=0)
-    - [Solutions](hello)
+    - [Solutions](hello) 
 
-+ **May 5th**: Neurocomputational phenotypes 
-    - [Intro paper](https://www.princeton.edu/~ndaw/d10.pdf)
-    - [M&K&G Section C](https://boulderschool.yale.edu/sites/default/files/files/DayanAbbott.pdf)
-    - [**JC: Wilson & Collins**](https://elifesciences.org/articles/49547)
-    - [Slides](https://www.dropbox.com/scl/fi/u475b0xkiu46jhofe96a6/Lecture9_2025.pdf?rlkey=d8flgm3colygx9q2o3l59qfbz&st=mfd8dgur&dl=0)
-    - [Recording](https://www.dropbox.com/scl/fi/x1lnzy9tjhss97injnid4/Lecture9.mp4?rlkey=6hz19haeba8709mp4wbufpic9&st=zfmy20t2&dl=0)
++ **Apr. 21st**: Spring Break 
 
-+ **May 19th**: Student presentations 
++ **Apr. 28th**: Hidden Markov models (Ülgen Kilic) · *Data-driven · Fitting*
+
++ **May 5th**: Model fitting II: Hierarchical fitting (Blair Shevlin) · *Fitting*
+
++ **May 12th**: Student presentations 
 
 **Grading:** 
 
