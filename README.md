@@ -2,8 +2,6 @@
 
 **Instructors**: [Vincenzo Fiore](https://profiles.mountsinai.org/vincenzo-guido-fiore), [Angela Radulescu](https://www.angelaradulescu.com/) 
 
-**Teaching Assistant**: [Ülgen Kilic](https://ulgenklc.github.io/)
-
 **Time**: Wednesdays 10am-1pm
 
 **Location**: Sinai Center for Computational Psychiatry, 55 W 125th St, Floor 13
@@ -46,6 +44,7 @@ Recommended background:
     - [Solutions](https://colab.research.google.com/drive/13yQBFisQAYE3tD9BZFEnvgj_Mg_jNoWH?usp=drive_link) 
 
 + **Feb. 24th**: Model fitting I (Vincenzo Fiore) · *Fitting*
+    - [**JC: Wilson & Collins**](https://elifesciences.org/articles/49547)
 
 + **Mar. 3rd**: Anxiety, avoidance and sequential evaluation (Angela Radulescu) · *RL · Simulation*
     - [Intro paper](https://lilianweng.github.io/posts/2018-02-19-rl-overview/)
@@ -76,9 +75,9 @@ Recommended background:
     - [Solutions](https://colab.research.google.com/drive/1aIjGY9H9ni3OpKYwK1Dh_Fi-Lew2VWbA) 
 
 + **Mar. 24th**: Attention, goals and other agents (Angela Radulescu) · *RL · Simulation*
-    - [Intro paper](https://www.sciencedirect.com/science/article/pii/S1364661323002127)
+    - [Intro paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC6472955/)
     - [S&B Ch. 9](https://www.dropbox.com/scl/fi/svqaxubvhy9g1jnetsfkv/RLbook2020-Chapter-9.pdf?rlkey=lwu8x0phypngsh6gvoeyhnstl&dl=0)
-    - [**JC: Berwian et al.**](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2761562)
+    - [**JC: Dulberg et al.**](https://doi.org/10.1073/pnas.2221180120)
     - [Slides](https://www.dropbox.com/scl/fi/l1w4oxrzea86mg936wwnk/Lecture-5.pdf?rlkey=l5z94rc8bxhnq66i48x839jhq&dl=0)
     - [Recording](https://www.dropbox.com/scl/fi/ba27ld6msa901qi8sm4ij/Lecture-5.mp4?rlkey=fc6lq3xlfrgx1bqigtegv0c62&dl=0)
     - [Code](hello)
@@ -97,7 +96,7 @@ Recommended background:
 + **Apr. 7th**: Neurocomputational phenotypes (Vincenzo Fiore) · *Bayes · Fitting*
     - [Intro paper](https://www.princeton.edu/~ndaw/d10.pdf)
     - [M&K&G Section C](https://boulderschool.yale.edu/sites/default/files/files/DayanAbbott.pdf)
-    - [**JC: Wilson & Collins**](https://elifesciences.org/articles/49547)
+    - **JC: TBD**
     - [Slides](https://www.dropbox.com/scl/fi/u475b0xkiu46jhofe96a6/Lecture9_2025.pdf?rlkey=d8flgm3colygx9q2o3l59qfbz&st=mfd8dgur&dl=0)
     - [Recording](https://www.dropbox.com/scl/fi/x1lnzy9tjhss97injnid4/Lecture9.mp4?rlkey=6hz19haeba8709mp4wbufpic9&st=zfmy20t2&dl=0) 
 
