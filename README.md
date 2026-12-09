@@ -1,6 +1,8 @@
 # Fundamentals of computational psychiatry - Spring 2027
 
-**Instructors**: [Vincenzo Fiore](https://profiles.icahn.mssm.edu/vincenzo-fiore), [Angela Radulescu](https://www.angelaradulescu.com/) 
+**Course Directors**: [Vincenzo Fiore](https://profiles.icahn.mssm.edu/vincenzo-fiore), [Angela Radulescu](https://www.angelaradulescu.com/) 
+
+**Guest Lecturers**: [Ülgen Kilic](https://ulgenklc.github.io/), [Blair Shevlin](https://blairshevlin.github.io/) 
 
 **Time**: Wednesdays 10am-1pm
 
