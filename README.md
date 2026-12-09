@@ -8,8 +8,6 @@
 
 **Location**: TBD
 
-**Format:** This course will have a hybrid lecture, lab and flipped journal club structure. Lectures will be held in person and will be followed by a live lab portion during which we will implement some of the key concepts covered in lecture. We will then have a student-led discussion of papers in the literature. We will make available recordings of each *lecture*.
-
 **Overview:** At the intersection of psychology, neuroscience and AI, computational models are aimed at understanding the mechanisms underlying cognitive processes that drive behavior, and how these processes are altered in neuropsychiatric disorders. In this course, we will discuss some of the goals, foundational ideas, and technical concepts behind computational modeling. We will survey several modeling approaches, including Bayesian inference, reinforcement learning and neural modeling. And we will get hands on experience with building and fitting models to data from different modalities.  
 
 **Pre-requisites:** The course assumes beginner-to-intermediate proficiency in programming tools for data analysis. For each class, coding materials will be provided in MATLAB or Python. In general, materials will take the form of self-contained codebases which students can modify to suit the problem at hand. If you are unsure of the expected coding level, you are encouraged to consult with the instructors.
@@ -32,7 +30,7 @@ Recommended background:
 
 + [Dayan, P., & Abbott, L. (2001). Theoretical neuroscience.](https://boulderschool.yale.edu/sites/default/files/files/DayanAbbott.pdf) 
 
-**Course structure:** The course introduces two widely used theory-driven modeling frameworks in computational psychiatry—reinforcement learning (RL) and Bayesian inference (Bayes)—alongside neural dynamics and data-driven approaches such as hidden Markov models. Model fitting is integrated throughout the course, giving students hands-on experience fitting each class of models to behavioral data. Most weeks also include a student-led journal club (JC), in which pairs of students present a paper from the computational psychiatry literature that applies that week's methods, and lead the class discussion.
+**Course structure:** The course introduces two widely used theory-driven modeling frameworks in computational psychiatry—reinforcement learning (RL) and Bayesian inference (Bayes)—alongside neural dynamics and data-driven approaches such as hidden Markov models. Model fitting is integrated throughout the course, giving students hands-on experience fitting each class of models to behavioral data. Each session combines an in-person lecture, a live lab in which we implement key concepts from the lecture, and, in most weeks, a student-led journal club (JC), in which pairs of students present a paper from the computational psychiatry literature that applies that week's methods and lead the class discussion. Recordings of each lecture will be made available.
 
 **Schedule:**
 
