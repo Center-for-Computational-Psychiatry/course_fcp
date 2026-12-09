@@ -1,4 +1,4 @@
-# Foundations of computational psychiatry - Spring 2027
+# Fundamentals of computational psychiatry - Spring 2027
 
 **Instructors**: [Vincenzo Fiore](https://profiles.icahn.mssm.edu/vincenzo-fiore), [Angela Radulescu](https://www.angelaradulescu.com/) 
 
