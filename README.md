@@ -126,10 +126,3 @@ This is a P/F course. Each of the following contributes to whether a student pas
 + Completion of classwork (30%)
 + Journal club presentation (15%)
 + Final project: paper and presentation (30%)
-
-In addition, to pass the course students must:
-
-+ Have no more than 2 unexcused absences
-+ Complete at least 80% of the in-class classwork notebooks
-+ Present one journal club paper
-+ Submit and present the final project
