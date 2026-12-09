@@ -30,7 +30,7 @@ Recommended background:
 
 + [Dayan, P., & Abbott, L. (2001). Theoretical neuroscience.](https://boulderschool.yale.edu/sites/default/files/files/DayanAbbott.pdf) 
 
-**Course structure:** The course introduces two widely used theory-driven modeling frameworks in computational psychiatry—reinforcement learning (RL) and Bayesian inference (Bayes)—alongside neural dynamics and data-driven approaches such as hidden Markov models. Model fitting is integrated throughout the course, giving students hands-on experience fitting each class of models to behavioral data. Each session combines an in-person lecture, a live lab in which we implement key concepts from the lecture, and, in most weeks, a student-led journal club (JC), in which pairs of students present a paper from the computational psychiatry literature that applies that week's methods and lead the class discussion. Recordings of each lecture will be made available.
+**Course structure:** The course introduces two widely used theory-driven modeling frameworks in computational psychiatry—reinforcement learning (RL) and Bayesian inference (Bayes)—alongside neural dynamics and data-driven approaches such as hidden Markov models. Model fitting is integrated throughout the course, giving students hands-on experience fitting each class of models to behavioral data. Each session combines an in-person lecture, graded classwork (a notebook, completed in class, in which students implement key concepts from the lecture), and, in most weeks, a student-led journal club (JC), in which pairs of students present a paper from the computational psychiatry literature that applies that week's methods and lead the class discussion. Recordings of each lecture will be made available.
 
 **Schedule:**
 
@@ -120,7 +120,7 @@ Recommended background:
 
 **Grading:** 
 
-This is a P/F course. The course is considered passed based on attendance and participation, paper presentations, completion of coding exercises and the final paper. 
+This is a P/F course. The course is considered passed based on attendance and participation, paper presentations, completion of classwork and the final paper. 
 
 
 
