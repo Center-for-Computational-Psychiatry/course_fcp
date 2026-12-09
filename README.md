@@ -120,8 +120,16 @@ Recommended background:
 
 **Grading:** 
 
-This is a P/F course. The course is considered passed based on attendance and participation, paper presentations, completion of classwork and the final paper. 
+This is a P/F course. Each of the following contributes to whether a student passes:
 
++ Attendance and participation (25%)
++ Completion of classwork (30%)
++ Journal club presentation (15%)
++ Final project: paper and presentation (30%)
 
+In addition, to pass the course students must:
 
-
++ Have no more than 2 unexcused absences
++ Complete at least 80% of the in-class classwork notebooks
++ Present one journal club paper
++ Submit and present the final project
