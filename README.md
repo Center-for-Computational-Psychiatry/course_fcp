@@ -1,6 +1,6 @@
 # Foundations of computational psychiatry - Spring 2027
 
-**Instructors**: [Vincenzo Fiore](https://profiles.mountsinai.org/vincenzo-guido-fiore), [Angela Radulescu](https://www.angelaradulescu.com/) 
+**Instructors**: [Vincenzo Fiore](https://profiles.icahn.mssm.edu/vincenzo-fiore), [Angela Radulescu](https://www.angelaradulescu.com/) 
 
 **Time**: Wednesdays 10am-1pm
 
