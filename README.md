@@ -4,7 +4,7 @@
 
 **Time**: Wednesdays 10am-1pm
 
-**Location**: Sinai Center for Computational Psychiatry, 55 W 125th St, Floor 13
+**Location**: TBD
 
 **Format:** This course will have a hybrid lecture, lab and flipped journal club structure. Lectures will be held in person and will be followed by a live lab portion during which we will implement some of the key concepts covered in lecture. We will then have a student-led discussion of papers in the literature. We will make available recordings of each *lecture*.
 
@@ -30,7 +30,7 @@ Recommended background:
 
 + [Dayan, P., & Abbott, L. (2001). Theoretical neuroscience.](https://boulderschool.yale.edu/sites/default/files/files/DayanAbbott.pdf) 
 
-**Course structure:** The course covers two theory-driven modeling frameworks, reinforcement learning (*RL*) and Bayesian inference (*Bayes*), as well as neural dynamics and *data-driven* approaches such as hidden Markov models. Model fitting lectures are spread throughout the course, so that students get hands-on experience fitting each type of model as they learn about it. Each lecture is tagged with its framework and whether it focuses on *simulation* or *fitting*.
+**Course structure:** The course introduces two widely used theory-driven modeling frameworks in computational psychiatry—reinforcement learning (RL) and Bayesian inference (Bayes)—alongside neural dynamics and data-driven approaches such as hidden Markov models. Model fitting is integrated throughout the course, giving students hands-on experience fitting each class of models to behavioral data. Most weeks also include a student-led journal club (JC), in which pairs of students present a paper from the computational psychiatry literature that applies that week's methods, and lead the class discussion.
 
 **Schedule:**
 
@@ -43,10 +43,10 @@ Recommended background:
     - [Code](https://colab.research.google.com/drive/16Mv1O9MBzsEElsJiPHD8wbxarwbtZf2a?usp=sharing)
     - [Solutions](https://colab.research.google.com/drive/13yQBFisQAYE3tD9BZFEnvgj_Mg_jNoWH?usp=drive_link) 
 
-+ **Feb. 24th**: Model fitting I (Vincenzo Fiore) · *Fitting*
++ **Feb. 24th**: Model fitting I (Vincenzo Fiore)
     - [**JC: Wilson & Collins**](https://elifesciences.org/articles/49547)
 
-+ **Mar. 3rd**: Anxiety, avoidance and sequential evaluation (Angela Radulescu) · *RL · Simulation*
++ **Mar. 3rd**: Anxiety, avoidance and sequential evaluation (Angela Radulescu)
     - [Intro paper](https://lilianweng.github.io/posts/2018-02-19-rl-overview/)
     - [S&B Ch. 3](https://www.dropbox.com/s/l00l0ctmcuhj42y/RLbook2020-Chapter%203.pdf?dl=0)
     - [S&B Ch. 4](https://www.dropbox.com/s/bdp3wp63q7myucv/RLbook2020-Chapter%204.pdf?dl=0)
@@ -56,7 +56,7 @@ Recommended background:
     - [Code](https://colab.research.google.com/drive/1u6XzVbdeFgR1ev6mXHvEn68czfvTea7M#scrollTo=yIHsc5_kd1yL)
     - [Solutions](https://colab.research.google.com/drive/12caet74yDhRGY8iZjpbZg2VyrnQTqF0R) 
 
-+ **Mar. 10th**: Mood instability and learning (Angela Radulescu) · *RL · Simulation*
++ **Mar. 10th**: Mood instability and learning (Angela Radulescu)
     - [Intro paper](https://www.princeton.edu/~yael/Publications/Niv2009.pdf)
     - [S&B Ch. 6](https://www.dropbox.com/s/p2njyivzwzaljis/RLbook2020-Chapter%206.pdf?dl=0)
     - [**JC: Rutledge et al.**](https://pubmed.ncbi.nlm.nih.gov/25092308/)
@@ -65,7 +65,7 @@ Recommended background:
     - [Code](https://colab.research.google.com/drive/1hP4p-zNHg7ms1OWKk21rSyqnBVtKWLuZ#scrollTo=RFDVLwReQrWT)
     - [Solutions](hello) 
 
-+ **Mar. 17th**: Depression, effort and planning (Angela Radulescu) · *RL · Simulation*
++ **Mar. 17th**: Depression, effort and planning (Angela Radulescu)
     - [Intro paper](https://pubmed.ncbi.nlm.nih.gov/25705929/)
     - [S&B Ch. 8](https://www.dropbox.com/scl/fi/20p0zrk5z9jo5b272dz00/RLbook2020-Chapter-8.pdf?rlkey=87qmi9sezfxtt0s4z1zrdz2z9&dl=0)
     - [**JC: Huys et al.**](https://pmc.ncbi.nlm.nih.gov/articles/PMC3297555/pdf/pcbi.1002410.pdf)
@@ -74,7 +74,7 @@ Recommended background:
     - [Code](https://colab.research.google.com/drive/19sUF20ukbDd16Dl35wxsibZnCz-0fjNC#scrollTo=ffRJS2ROra4O)
     - [Solutions](https://colab.research.google.com/drive/1aIjGY9H9ni3OpKYwK1Dh_Fi-Lew2VWbA) 
 
-+ **Mar. 24th**: Attention, goals and other agents (Angela Radulescu) · *RL · Simulation*
++ **Mar. 24th**: Attention, goals and other agents (Angela Radulescu)
     - [Intro paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC6472955/)
     - [S&B Ch. 9](https://www.dropbox.com/scl/fi/svqaxubvhy9g1jnetsfkv/RLbook2020-Chapter-9.pdf?rlkey=lwu8x0phypngsh6gvoeyhnstl&dl=0)
     - [**JC: Dulberg et al.**](https://doi.org/10.1073/pnas.2221180120)
@@ -83,7 +83,7 @@ Recommended background:
     - [Code](hello)
     - [Solutions](https://colab.research.google.com/drive/1EXpsA7hIZuJYhKaFbQJh0T3PcYPbRPKj) 
 
-+ **Mar. 31st**: Belief updating with discrete evidence (Vincenzo Fiore) · *Bayes · Simulation*
++ **Mar. 31st**: Belief updating with discrete evidence (Vincenzo Fiore)
     - [Intro paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC8823284/)
     - [M&K&G Ch. 1](https://www.cns.nyu.edu/malab/static/files/Bayesian_models_of_perception_and_action_v3.pdf)
     - [M&K&G Ch. 2](https://www.cns.nyu.edu/malab/static/files/Bayesian_models_of_perception_and_action_v3.pdf)
@@ -93,14 +93,14 @@ Recommended background:
     - [Python code](https://www.dropbox.com/scl/fi/1j03c7w9akcxz4chs7jsl/Lecture6_code_python.zip?rlkey=cf6m9aezppb2sxsn72ykr154q&dl=0)
     - [Solutions](hello) 
 
-+ **Apr. 7th**: Neurocomputational phenotypes (Vincenzo Fiore) · *Bayes · Fitting*
++ **Apr. 7th**: Neurocomputational phenotypes (Vincenzo Fiore)
     - [Intro paper](https://www.princeton.edu/~ndaw/d10.pdf)
     - [M&K&G Section C](https://boulderschool.yale.edu/sites/default/files/files/DayanAbbott.pdf)
     - **JC: TBD**
     - [Slides](https://www.dropbox.com/scl/fi/u475b0xkiu46jhofe96a6/Lecture9_2025.pdf?rlkey=d8flgm3colygx9q2o3l59qfbz&st=mfd8dgur&dl=0)
     - [Recording](https://www.dropbox.com/scl/fi/x1lnzy9tjhss97injnid4/Lecture9.mp4?rlkey=6hz19haeba8709mp4wbufpic9&st=zfmy20t2&dl=0) 
 
-+ **Apr. 14th**: Non-linear dynamics in the brain (Vincenzo Fiore) · *Neural dynamics · Simulation*
++ **Apr. 14th**: Non-linear dynamics in the brain (Vincenzo Fiore)
     - [Intro paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC2691385/)
     - [D & A Ch. 7](https://boulderschool.yale.edu/sites/default/files/files/DayanAbbott.pdf)
     - [**JC: Suryanarayana et al.**](https://www.sciencedirect.com/science/article/pii/S0893608018302880)
@@ -112,9 +112,9 @@ Recommended background:
 
 + **Apr. 21st**: Spring Break 
 
-+ **Apr. 28th**: Hidden Markov models (Ülgen Kilic) · *Data-driven · Fitting*
++ **Apr. 28th**: Hidden Markov models (Ülgen Kilic)
 
-+ **May 5th**: Model fitting II: Hierarchical fitting (Blair Shevlin) · *Fitting*
++ **May 5th**: Model fitting II: Hierarchical fitting (Blair Shevlin)
 
 + **May 12th**: Student presentations 
 
